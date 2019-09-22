@@ -52,8 +52,8 @@ client_secret | string | true | secret related to **client_id**
 
 ## Response description
 
-Name		  | TYpe	 | Description
-------------- | ------------------- |:---------------------:| ------------
+Name		  | Type	 | Description
+:------------- | ------------------- |:---------------------
 access_token |	string	|	token to be used in oauth2 flow 
 token_type |	string	|	toke type
 expires_in |	string	|	The lifetime of the access token. [s] mean seconds, [m] minutes, etc
