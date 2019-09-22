@@ -52,8 +52,8 @@ token | string | true | access_token previously generated using credentials.
 
 ## Response description
 
-Name		  | TYpe	 | Description
-------------- | ------------------- |:---------------------
+Name		  | Type	 | Description
+:------------- | ------------------- |:---------------------
 client_id |	string	|	client_id used in token generation
 iat |	string	| Integer timestamp, measured in the number of seconds since January 1 1970 UTC, indicating when this token was originally issued, as defined in JWT
 exp |	string	|	Integer timestamp, measured in the number of seconds since January 1 1970 UTC, indicating when this token will expire, as defined in JWT
