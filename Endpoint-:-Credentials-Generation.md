@@ -16,9 +16,9 @@
 
   `POST`
 
-## Cabeceras de la Petición
+## HEADERS
 
-Nombre		  | Tipo	         	| Valor
+Name		  | Type	         	| Value
 ------------- | ------------------- | -------------
 Content-Type  | string 				| application/json
 Authorization  | string 				| Basic am9uOmRvZQ==
