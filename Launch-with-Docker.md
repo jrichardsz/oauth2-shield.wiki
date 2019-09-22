@@ -1,12 +1,22 @@
 # Build
 
+Just clone the repository and execute:
+
 ```sh
 docker build --rm -t oauth2-shield .
 ```
 
+# Database
+
+Use any mysql (5.7) or try it with docker
+
+```sh
+docker run -d -p 3306:3306 --name mysql -e MYSQL_ROOT_PASSWORD=woofwoofwoof mysql:5.7 --character-set-server=utf8 --collation-server=utf8_general_ci
+```
+
 # Run 
 
-If your database is **192.168.1.101** and the desired port **8081**
+If your database is **192.168.1.101** and the desired port for app is **8081**, execute this:
 
 ```
 docker run -d \
