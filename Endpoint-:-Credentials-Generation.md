@@ -51,9 +51,11 @@ application_name | string | true | Server or application identifier that will us
 
 ## Response description
 
-Name		  | TYpe	 | Description
-------------- | ------------------- |:---------------------:| ------------
+Name		  | Type	 | Description
+:------------- | ------------------- |:---------------------
 client_id |	string	|	client_id to exchange for the token 
 client_secret |	string	|	secret related to **client_id**
 
-> Note: Save this values, because you will need to create a new ones if lost them.
+> Note 1: Save this values, because you will need to create a new ones if lost them.
+
+> Note 2: As [spec](https://tools.ietf.org/html/rfc6749#section-4.4.3) says, **refresh token** must not be returned for clients. To get a new token simply initiate another Client Credentials Grant flow to the /oauth/token endpoint. There is no user interaction involved, so your application can do this at any time. [Source](https://community.auth0.com/t/how-to-get-refresh-token-with-client-credentials/7028)
