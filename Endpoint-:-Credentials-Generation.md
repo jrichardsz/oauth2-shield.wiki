@@ -1,8 +1,8 @@
 
-# Credentials generation
+# Client Registration
 
 ----
-  Client id and client secret generation
+  Client registration
 
 ## API
 
@@ -10,7 +10,7 @@
 
 ## ENDPOINT
 
- `/oauth2/credentials`
+ `/oauth2/client`
 
 ## Method
 
