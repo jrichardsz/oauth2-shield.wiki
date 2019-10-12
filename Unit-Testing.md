@@ -27,3 +27,5 @@ Endpoints
   /oauth2/introspect
     ✓ token must be active (225ms)
 ```
+
+If any other log is showed, it will mean that your modifications are **wrong!!** and/or Pull request will be denied.
