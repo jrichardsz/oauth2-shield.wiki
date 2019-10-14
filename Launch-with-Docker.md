@@ -24,6 +24,8 @@ docker run -d \
 -i -t jrichardsz/oauth2-shield
 ```
 
+> note the use of a public docker image: **jrichardsz/oauth2-shield** 
+
 ---
 
 # Option 3: Build and run your own image
