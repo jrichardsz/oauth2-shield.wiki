@@ -4,26 +4,24 @@
 
 # Endpoints
 
-| Endpoint        | Description  | Specification
-|:------------- |:-----| :-----
-| /oauth2/credentials  | client id & client secret generator | [click here](https://github.com/jrichardsz/oauth2-shield/wiki/Endpoint-:-Credentials-Generation)
-| /oauth2/token      | access_token generation | [click here](https://github.com/jrichardsz/oauth2-shield/wiki/Endpoint-:-Token-Generation)
-| /oauth2/introspect      | return meta information surrounding the token | [click here](https://github.com/jrichardsz/oauth2-shield/wiki/Endpoint-:-Token-Introspect)
-
-# Oauth2 Flow
-
-[Click here](https://github.com/jrichardsz/oauth2-shield/wiki/Oauth2-Flow)
+| Endpoint        | description  |
+|:------------- |:-----|
+| /oauth2/credentials      | client id & client secret generator
+| /oauth2/token      | access_token generation
+| /oauth2/introspect      | return meta information surrounding the token
 
 # Prerequisites
 
 - Linux
 - Nodejs >= 8
-- Mysql = 5.7. **Another version, show errors**
+- Mysql = 5.7.*
+  - **Another version, show errors and unexpected behaviors**
+  - Execute sql script : /ddl.sql
 
 # Required variables
 
 
-| Variable        | description  |
+| Variable        | Description  |
 |:------------- |:-----|
 | token_secret      | alphanumeric string required to jwt token generation
 | token_life      | string representation of token expiration time. Example: 10s, 50m, 1h,etc
@@ -32,48 +30,57 @@
 | database_password      | password related to **database_user**.
 | database_port      | mysql port. Most of the time is 3306
 | database_name      | name of database.
+| database_connection_management      | database connection type: single or pool. Default: single
+| database_connection_pool_limit      | The maximum number of database connections to create at once. Check [this](https://www.npmjs.com/package/mysql)
 | auth_realm      | alphanumeric string required to basic auth entropy.
 | auth_user      | user to perform requests to **/oauth2/credentials** endpoint .
 | auth_password      | password related to **auth_user**
 | TZ      | Linux timezone. **IMPORTANT FOR DATES AND EXPIRATION TIME**. Example: 'America/Lima'
 
-# Development Running
+
+# Run for Developers
 
 Just
 ```
 npm install
 ```
 
-Export required [variables](https://github.com/jrichardsz/oauth2-shield/wiki/Required-Variables) and startup your mysql
+Export required [variables](https://github.com/jrichardsz/oauth2-shield/wiki/Required-Variables#quickly-configuration), startup your mysql
 
-And
+And execute
 ```
 npm run dev
 ```
 
 
-# Production Running
+# Run in Production environments
 
 Just
 ```
 npm install
 ```
 
-Export required [variables](https://github.com/jrichardsz/oauth2-shield/wiki/Required-Variables) and startup your mysql
+Export required [variables](https://github.com/jrichardsz/oauth2-shield/wiki/Required-Variables#quickly-configuration), startup your mysql
 
-And
+And execute
 ```
 npm run start
 ```
 
-# Docker
+# Run with Docker
 
 Check this [guideline](https://github.com/jrichardsz/oauth2-shield/wiki/Launch-with-Docker)
 
+# Unit Testing
+
+Check this [guideline](https://github.com/jrichardsz/oauth2-shield/wiki/Unit-Testing)
+
 # TO-DO
 
-- Unit Tests
-- Add UI for management events
+- More unit tests
+- Add UI for management
+- Upload to public docker hub
+- Add docker-compose
 
 # Contributors
 
