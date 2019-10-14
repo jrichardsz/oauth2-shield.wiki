@@ -1,6 +1,6 @@
-# Variables
+# Parameters Description
 
-| Variable        | description  |
+| Parameter        | Description  |
 |:------------- |:-----|
 | token_secret      | alphanumeric string required to jwt token generation
 | token_life      | string representation of token expiration time. Example: 10s, 50m, 1h,etc
@@ -16,7 +16,8 @@
 | auth_password      | password related to **auth_user**
 | TZ      | Linux timezone. **IMPORTANT FOR DATES AND EXPIRATION TIME**. Example: 'America/Lima'
 
-# Export default variables in linux
+--- 
+# Quickly configuration
 
 ```
 export token_secret=meowmeowmeow
@@ -34,7 +35,8 @@ export auth_password=moomoomoomoo
 
 export TZ='America/Lima'
 ```
-# Export variables for database pool connections
+---
+# Database connection pool configuration
 
 ```
 export token_secret=meowmeowmeow
@@ -46,7 +48,6 @@ export database_password=woofwoofwoof
 export database_port=3306
 export database_name=shield
 export database_connection_management=pool
-# adjust this value according to your performance tests
 export database_connection_pool_limit=50
 
 export auth_realm=quackquackquack
@@ -55,3 +56,5 @@ export auth_password=moomoomoomoo
 
 export TZ='America/Lima'
 ```
+
+> Adjust **database_connection_pool_limit** value according to your performance tests
